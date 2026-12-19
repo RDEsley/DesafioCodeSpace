@@ -1,5 +1,10 @@
 # Resolvendo Códigos em Python com o Github Copilot
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Desafio de estudo: resolver códigos em Python com GitHub Copilot e Codespaces. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+
 ## 1 - Concatenando Dados 🐾
 
 Descrição:
@@ -66,3 +71,18 @@ Uma dica é: Utilize conceitos de manipulação de strings para inverter a palav
 * Manipulação de strings em Python, especialmente invertendo uma string.
 * Compreensão de como comparar a string original com sua versão invertida para determinar se é um palíndromo.
 * Introdução ao conceito de palíndromos e sua aplicação em problemas de programação.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
+
+<sub>Feito em Brasília, DF</sub>
+
+</div>
